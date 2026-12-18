@@ -1,4 +1,5 @@
 # SkillLink
+<<<<<<< HEAD
 
 SkillLink is a full-stack skilled workforce marketplace built with React, Vite, Node.js, Express, MongoDB, and Mongoose.
 
@@ -441,3 +442,6 @@ Worker images and verification documents are stored on local disk. Use a host wi
 - Add private object storage for worker uploads and an operational retention policy.
 - Add automated browser tests and broaden API integration coverage for every schedule/cancellation branch.
 - Configure monitoring, backups, and deployment-specific health/readiness checks.
+=======
+SkillLink is a skilled workforce marketplace that connects customers with service professionals through a centralized digital platform.  The project provides three major dashboards: Customer, Worker, and Admin.
+>>>>>>> 4d83a91e5fba77003d38e83d66ba421dced0f7cc
