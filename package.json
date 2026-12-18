@@ -1,0 +1,16 @@
+{
+  "name": "skillslink",
+  "version": "1.0.0",
+  "description": "SkillLink full-stack skilled workforce marketplace",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
