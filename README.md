@@ -445,3 +445,19 @@ Worker images and verification documents are stored on local disk. Use a host wi
 =======
 SkillLink is a skilled workforce marketplace that connects customers with service professionals through a centralized digital platform.  The project provides three major dashboards: Customer, Worker, and Admin.
 >>>>>>> 4d83a91e5fba77003d38e83d66ba421dced0f7cc
+>>>>>>> ## 🎥 Project Demo Video
+
+Watch the complete demonstration of the SkillLink – Full-Stack Skilled Workforce Marketplace.
+
+*Demo Video:* [Click here to watch the SkillLink Project Demo]()
+
+The demonstration covers:
+- Customer registration and login
+- Worker registration and login
+- Customer dashboard
+- Worker dashboard
+- Service categories and worker search
+- Service requests and booking management
+- Booking tracking
+- Reviews and ratings
+- Admin dashboard and worker verification
