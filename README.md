@@ -449,7 +449,7 @@ SkillLink is a skilled workforce marketplace that connects customers with servic
 
 Watch the complete demonstration of the SkillLink – Full-Stack Skilled Workforce Marketplace.
 
-*Demo Video:* [Click here to watch the SkillLink Project Demo]()
+*Demo Video:* [Click here to watch the SkillLink Project Demo](https://drive.google.com/file/d/1I9ApJWtTFPvV-wIegd_zUm0LyMOeCrx3/view?usp=drive_link)
 
 The demonstration covers:
 - Customer registration and login
